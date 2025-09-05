@@ -1,0 +1,41 @@
+# This file specifies files that are *not* uploaded to Google Cloud
+# when using gcloud commands like `gcloud builds submit`
+
+.gcloudignore
+.git
+.gitignore
+
+node_modules/
+npm-debug.log
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.DS_Store
+.vscode/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*
+
+# Documentation and README files
+README.md
+README-DEPLOYMENT.md
+*.md
+
+# Test files
+test/
+tests/
+*_test.py
+*_test.js
+
+# Coverage and build artifacts
+coverage/
+.coverage
+.nyc_output
+dist/
+build/
